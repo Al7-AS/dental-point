@@ -530,3 +530,29 @@ body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
 @media (min-width: 900px) { .service-icon { width: 54px; height: 54px; } .service-icon svg { width: 32px; height: 32px; } }
 .service-icon svg { width: 36px; height: 36px; }
 @media (min-width: 900px) { .service-icon svg { width: 36px; height: 36px; } }
+
+/* ---------- تنبيه النسخة التجريبية ---------- */
+.demo-bar {
+  background: linear-gradient(90deg, #fbf0dc 0%, #f7e6c8 100%);
+  border-bottom: 1px solid rgba(169, 124, 51, .3);
+  color: #6a4d1b;
+  font-size: .8rem;
+  line-height: 1.75;
+  padding: .55rem 1rem;
+  text-align: center;
+}
+.demo-bar .demo-tag {
+  display: inline-flex; align-items: center;
+  background: #a97c33; color: #fff;
+  font-size: .68rem; font-weight: 700;
+  padding: .12rem .55rem; border-radius: 999px;
+  margin-inline-end: .45rem; vertical-align: middle;
+  white-space: nowrap;
+}
+.demo-bar strong { font-weight: 700; }
+.footer-demo {
+  margin-top: 1.6rem; padding-top: 1.2rem;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+  font-size: .8rem; line-height: 1.9; color: rgba(255, 255, 255, .62);
+}
+@media (min-width: 900px) { .demo-bar { font-size: .85rem; } }
