@@ -32,7 +32,7 @@ GitHub Pages: branch `main`, folder `/` (root). No Actions, no build output.
 - **Type.** Arabic webfonts are subset to Arabic + Latin and self-hosted, so there is no Google Fonts request and no layout shift from a late font swap.
 - **Hours.** `site.js` reads the clinic's hours and computes an open/closed state in `Africa/Cairo`, then highlights today's row. Without JS the badge stays hidden and the table still reads fine.
 - **Map.** Google's `output=embed` endpoint returns a 301 and refuses framing, so the map is a static OpenStreetMap render with the required attribution, plus a button that opens the exact address in Google Maps.
-- **Schema.** `Dentist` JSON-LD with phone, postal address, opening hours and the eight services.
+- **Indexing.** This is an independent demo: `noindex` is set and no structured data is included.
 - **No stock imagery.** No photos, no testimonials, no invented numbers. The service icons are inline SVG drawn for this page.
 
 ## Editing content
